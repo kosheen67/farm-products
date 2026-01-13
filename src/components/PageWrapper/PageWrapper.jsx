@@ -1,4 +1,4 @@
-import './PageWrapper.module.css'
+import classes from './PageWrapper.module.css'
 import Header from './../Header/Header'
 import MainPage from '../MainPage/MainPage';
 import Footer from '../Footer/Footer';
@@ -7,7 +7,7 @@ const PageWrapper = () => {
     return (
         <>
             <Header />
-            <main className='page-wrapper__main'>
+            <main className={classes.pageWrapper__main}>
                 <MainPage />
             </main>
             <Footer />

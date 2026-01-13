@@ -1,8 +1,9 @@
-import './Nav.module.css'
+import BuyButton from './BuyButton/BuyButton'
+import classes from './Nav.module.css'
 
 const Nav = () => {
     return (<>
-
+        <BuyButton>Купить</BuyButton>
     </>)
 }
 

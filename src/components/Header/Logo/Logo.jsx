@@ -1,10 +1,11 @@
-import './Logo.module.css'
+import classes from './Logo.module.css'
+import logoFarmer from '../../../assets/logo-farmer.png'
 
 const Logo = () => {
     return (<>
-        <a href='#' className='logo__link'>
-            <img src='../../../assets/logo-farmer.png' alt='логотип' />
-            <span className='logo__text'>Фермерские продукты</span>
+        <a href='/' className={classes.logo__link}>
+            <img src={logoFarmer} alt='логотип' />
+            <span className={classes.logo__text}>Фермерские продукты</span>
         </a>
     </>)
 }
