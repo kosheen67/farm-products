@@ -3,7 +3,7 @@ import './Logo.module.css'
 const Logo = () => {
     return (<>
         <a href='#' className='logo__link'>
-            <img src='../../../assets/logo-farmer.svg' alt='логотип' />
+            <img src='../../../assets/logo-farmer.png' alt='логотип' />
             <span className='logo__text'>Фермерские продукты</span>
         </a>
     </>)
