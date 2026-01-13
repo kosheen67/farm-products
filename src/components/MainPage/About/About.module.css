@@ -1,0 +1,59 @@
+.about {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    position: relative;
+    padding-left: 90px;
+    padding-top: 183px;
+    padding-bottom: 207px;
+    padding-right: 90px;
+    align-items: center;
+    z-index: 1;
+    box-sizing: border-box;
+    background-color: #D8ECFE;
+}
+
+.about__wrapper {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    position: relative;
+    max-width: 637px;
+    z-index: 3;
+}
+
+.about::after {
+    content: "";
+    display: block;
+    width: 446px;
+    height: 447px;
+    background-color: #C4E2FF;
+    border-radius: 50%;
+    position: absolute;
+    top: 76px;
+    bottom: 0;
+    right: 90px;
+}
+
+.about::before {
+    content: "";
+    display: block;
+    width: 273px;
+    height: 627px;
+    position: absolute;
+    top: 37px;
+    bottom: 0;
+    right: 177px;
+    background-image: url('./../../../assets/farmer.png');
+    background-repeat: no-repeat;
+    z-index: 4;
+    background-position: 0px 0px;
+}
+
+.about__text {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin-top: 24px;
+    padding-right: 99px;
+}

@@ -1,0 +1,44 @@
+.compareCard {
+    width: 540px;
+    min-height: 197px;
+    padding: 20px;
+    background-color: #E1EDCE;
+    box-sizing: border-box;
+}
+
+.compareCard__titleWrapper {
+    display: flex;
+}
+
+.compareCard__titleImage {
+    width: 52px;
+    height: 52px;
+}
+
+.compareCard__subtitle {
+    max-width: 178px;
+    background-color: #88AA4D;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 21px;
+    font-family: Inter, sans-serif;
+    padding: 2px 10px;
+}
+
+.compareCard__title {
+    margin: 0;
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 700;
+    font-family: Inter, sans-serif;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.compareCard__text {
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: Inter, sans-serif;
+    color: #333333;
+}

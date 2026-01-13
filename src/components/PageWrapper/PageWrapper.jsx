@@ -3,12 +3,12 @@ import Header from './../Header/Header'
 import MainPage from '../MainPage/MainPage';
 import Footer from '../Footer/Footer';
 
-const PageWrapper = () => {
+const PageWrapper = (props) => {
     return (
         <>
             <Header />
             <main className={classes.pageWrapper__main}>
-                <MainPage />
+                <MainPage compareList={props.compareList} />
             </main>
             <Footer />
         </>

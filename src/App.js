@@ -1,9 +1,10 @@
 import './App.css';
 import PageWrapper from './components/PageWrapper/PageWrapper';
+import compareList from './mocks/compareList';
 
-function App() {
+function App(props) {
   return (
-    <PageWrapper />
+    <PageWrapper compareList={compareList} />
   );
 }
 
