@@ -1,9 +1,14 @@
 .compareCard {
     width: 540px;
-    min-height: 197px;
+    height: 197px;
     padding: 20px;
     background-color: #E1EDCE;
     box-sizing: border-box;
+    margin: 5px;
+}
+
+.compareCard__shop {
+    background-color: #F8DDD7;
 }
 
 .compareCard__titleWrapper {
@@ -13,6 +18,7 @@
 .compareCard__titleImage {
     width: 52px;
     height: 52px;
+    margin-right: 20px;
 }
 
 .compareCard__subtitle {
@@ -23,6 +29,10 @@
     line-height: 21px;
     font-family: Inter, sans-serif;
     padding: 2px 10px;
+}
+
+.compareCard__subtitle__shop {
+    background-color: #F75531;
 }
 
 .compareCard__title {
@@ -41,4 +51,5 @@
     font-weight: 400;
     font-family: Inter, sans-serif;
     color: #333333;
+    padding: 0;
 }

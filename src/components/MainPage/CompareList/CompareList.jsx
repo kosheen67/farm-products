@@ -14,6 +14,7 @@ const CompareList = (props) => {
                     title={item.title}
                     about={item.about}
                 />
+
             </li>
         )
     })
